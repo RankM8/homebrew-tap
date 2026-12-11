@@ -1,6 +1,6 @@
 cask "whisperm8" do
-  version "2.27.0"
-  sha256 "2165a2d13a599ab76a234d41bd50b22bc7c44aec2f54cbe658a171b93d8ff88a"
+  version "2.27.1"
+  sha256 "cf0d32aab4206f974221e984df978ca118b0ef447bc5a493832b01f595ed07fb"
 
   url "https://github.com/RankM8/WhisperM8/releases/download/v#{version}/WhisperM8-#{version}.dmg"
   name "WhisperM8"
